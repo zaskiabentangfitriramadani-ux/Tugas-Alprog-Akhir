@@ -1,10 +1,9 @@
 ## Quality Control Data Analysis System
 Program analisis hasil inspeksi kualitas wiring harness yang dirancang untuk membantu proses pengolahan data pemeriksaan barang / produk. Program ini digunakan untuk mengidentifikasi  dan mengklasifikasikan jenis kecacatan atau barang Not Good (NG), menghitung presentase barang NG dari total barang yang telah diperiksa, serta menentukan prioritas evaluasi berdasarkan frekuensi NG yang ditemukan.
 # Identitas
-Nama        = Zaskia Bentang Fitri Ramadani 
-Kelas       = 1A Mekatronika dan Kecerdasan Buatan
-Mata Kuliah = Algoritma dan Pemrograman
-Jenis Tugas = Tugas Akhir
+- Nama        = Zaskia Bentang Fitri Ramadani 
+- Kelas       = 1A Mekatronika dan Kecerdasan Buatan
+- Mata Kuliah = Algoritma dan Pemrograman
 # 1. Latar Belakang
 Dalam proses pemeriksaan kualitas barang wiring harness, ditemukan kemungkinan barang yang tidak sesuai standar kualitas atau Not Good (NG). Setiap produk NG memiliki jenis kecacatan yang berbeda, sehingga diperlukan proses pencatatan dan pengelompokan agar hasil pemeriksaan dapat dianalisis dengan lebih mudah.
 Apabila data pemeriksaan hanya dicatat tanpa pengolahan lebih lanjut, proses identifikasi jenis kecacatan, perhitungan jumlah NG, dan penentuan prioritas evaluasi dapat menjadi kurang efisien.

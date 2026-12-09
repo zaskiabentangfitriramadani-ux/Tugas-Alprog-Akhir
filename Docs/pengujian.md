@@ -43,15 +43,15 @@ Pilih menu 9
 - Hasil sebenarnya: Sesuai
 11. Validasi Pilihan Menu
 Memasukkan angka di luar rentang pilihan menu, misalnya 10
-Hasil yang diharapkan: Program menolak input tersebut dan menampilkan pesan bahwa pilihan harus berada antara 0–9
-Hasil sebenarnya: Sesuai
+- Hasil yang diharapkan: Program menolak input tersebut dan menampilkan pesan bahwa pilihan harus berada antara 0–9
+- Hasil sebenarnya: Sesuai
 12. Validasi Input Menu Bukan Angka
 Memasukkan karakter atau huruf seperti abc ketika diminta memilih menu
-Hasil yang diharapkan: Program menampilkan pesan bahwa input harus berupa angka dan meminta pengguna memasukkan pilihan kembali
-Hasil sebenarnya: Sesuai
+- Hasil yang diharapkan: Program menampilkan pesan bahwa input harus berupa angka dan meminta pengguna memasukkan pilihan kembali
+- Hasil sebenarnya: Sesuai
 13. Data Kosong
 Menjalankan program tanpa memasukkan data, kemudian memilih menu yang membutuhkan data pemeriksaan, seperti menu 2, 3, 4, 5, 6, atau 8
-Hasil yang diharapkan: Program menampilkan pesan bahwa belum ada data pemeriksaan
-Hasil sebenarnya: Sesuai
+- Hasil yang diharapkan: Program menampilkan pesan bahwa belum ada data pemeriksaan
+- Hasil sebenarnya: Sesuai
 # Kesimpulan
 Berdasarkan pengujian yang dilakukan, setiap fitur dalam program diperiksa untuk memastikan kesesuaiannya dengan fungsi yang telah dirancang. Pengujian juga dilakukan terhadap beberapa kondisi input yang tidak sesuai dan kondisi ketika data pemeriksaan masih kosong. Hasil pengujian digunakan untuk mengetahui keberhasilan program serta bagian yang masih memerlukan perbaikan

@@ -1,8 +1,3 @@
-// Nama : Zaskia Bentang Fitri Ramadani
-// NIM : 2602290
-// Kelas : 1A Mekatronika dan Kecerdasan Buatan
-// Universitas Pendidikan Indonesia - Algoritma Pemrograman
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

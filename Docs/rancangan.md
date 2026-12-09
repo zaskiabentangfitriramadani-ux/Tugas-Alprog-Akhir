@@ -25,7 +25,7 @@ Data pemeriksaan disimpan menggunakan array dinamis sehingga kapasitas penyimpan
 7. Sorting = Mengurutkan jenis kecacatan berdasarkan frekuensi menggunakan Bubble Sort
 8. Searching = Mencari data berdasarkan nomor pemeriksaan menggunakan Linear Search
 9. Data Contoh = Menambahkan lima data simulasi untuk pengujian program
-# 4. Flowchard Program
+# 4. Pseudocode Program
 
 // Menu Utama
 
@@ -60,7 +60,7 @@ SELESAI
 
 // Input Pemeriksaan
 
-Mulai
+MULAI
   Periksa kapasitas penyimpanan
   Jika kapasitas tidak mencukupi
     Tambahkan kapasitas penyimpanan

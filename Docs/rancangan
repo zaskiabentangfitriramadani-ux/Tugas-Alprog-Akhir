@@ -1,0 +1,28 @@
+# 1. Gambaran Umum 
+Quality Control Data Analysis System adalah program berbasis terminal yang dibuat menggunakan bahasa C. Program ini digunakan untuk mengelola data pemeriksaan barang/produk wiring harness, mulai dari pencatatan hasil pemeriksaan hingga analisis jenis kecacatannya.
+Program menyediakann menu utama yang memungkinkan pengguna memilih fitur sesuai kebutuhan. Pengguna dapat memasukkan data pemeriksaan, melihat data, melakukan klasifikasi, menghitung presentase NG, mengurutkan jenis kecacatan, dan mencari data berdasarkan nomor pemeriksaan.
+# 2. Rancangan Struktur Data
+typedef struct {
+  int nomor;
+  int status;
+  int jenisNG;
+  char keterangan [100];
+} Pemeriksaan;
+
+Keterangan:
+- nomor: menyimpan nomor pemeriksaan produk.
+- status: menyimpan status produk, yaitu OK atau NG.
+- jenisNG: menyimpan kategori kecacatan produk.
+- keterangan: menyimpan penjelasan lebih detail mengenai kecacatan produk.
+Data pemeriksaan disimpan menggunakan array dinamis sehingga kapasitas penyimpanan dapat bertambah ketika jumlah data melebihi kapasitas awal.
+# 3. Rancangan Fungsi Program
+1. Menu Utama = Menampilkan pilihan fitur program
+2. Input Pemeriksaan = Memasukkan data pemeriksaan produk
+3. Tampilkan Data = Menampilkan seluruh data pemeriksaan
+4. Klasifikasi NG = Mengelompokkan produk berdasarkan kecacatannya
+5. Identifikasi NG = Menampilkam informasi jenis kecacatan produk
+6. Hitung Presentase NG = Menghitung presentase produk yang mengalami kecacatan
+7. Sorting = Mengurutkan jenis kecacatan berdasarkan frekuensi menggunakan Bubble Sort
+8. Searching = Mencari data berdasarkan nomor pemeriksaan menggunakan Linear Search
+9. Data Contoh = Menambahkan lima data simulasi untuk pengujian program
+# 4. Pseudocode / Flowchard Program

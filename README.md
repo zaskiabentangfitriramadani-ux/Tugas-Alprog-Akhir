@@ -70,7 +70,7 @@ Setelah proses kompilasi berhasil, jalankan:
 8.Pilih fitur tampilkan data pemeriksaan (2), klasifikasi (3), identifikasi (4), perhitungan NG Rate (5), sorting (6), searching (7), atau prioritas perbaikan sesuai kebutuhan (8) 
 9. Pilih menu (0) keluar untuk mengakhiri program
 # 10. Video Presentasi
-https://www.instagram.com/reel/Dgus6fQtq71/?cnvx=MTlxNGU1c2d0c3k2cg==
+https://youtu.be/qEIK_SiTHKY
 # 11. Sumber Pustaka dan Referensi
 1. Universitas Gadjah Mada. (2018). *Seri Tutorial Bahasa C – Bagian 9: Membangun Struktur-struktur*. https://ariana.web.ugm.ac.id/2018/07/18/seri-tutorial-bahasa-c-bagian-9-membangun-struktur-struktur/
 2. Universitas Pembangunan Jaya. *Modul Struktur Data: Materi VII – Sorting*. https://ocw.upj.ac.id/files/Textbook-INF202-Modul-Sruktur-Data.pdf

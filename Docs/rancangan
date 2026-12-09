@@ -25,4 +25,85 @@ Data pemeriksaan disimpan menggunakan array dinamis sehingga kapasitas penyimpan
 7. Sorting = Mengurutkan jenis kecacatan berdasarkan frekuensi menggunakan Bubble Sort
 8. Searching = Mencari data berdasarkan nomor pemeriksaan menggunakan Linear Search
 9. Data Contoh = Menambahkan lima data simulasi untuk pengujian program
-# 4. Pseudocode / Flowchard Program
+# 4. Flowchard Program
+
+// Menu Utama
+
+MULAI
+  Inisialisasi data pemeriksaan
+  ULANGI
+    Tampilkan menu utama
+    Input pilihan pengguna
+
+      JIKA pilihan adalah input pemeriksaan
+        Jalankan fitur input pemeriksaan
+      JIKA pilihan adalah tampilkan data
+        Jalankan fitur tampilkan data
+      JIKA pilihan adalah klasifikasi NG
+        Jalankan fitur klasifikasi NG
+      JIKA pilihan adalah identifikasi NG
+        Jalankan fitur identifikasi NG
+      JIKA pilihan adalah hitung persentase NG
+        Jalankan fitur perhitungan persentase
+      JIKA pilihan adalah sorting
+        Jalankan fitur pengurutan data
+      JIKA pilihan adalah searching
+        Jalankan fitur pencarian data
+      JIKA pilihan adalah data contoh
+        Tambahkan lima data simulasi
+      JIKA pilihan adalah keluar
+        Akhiri program
+      JIKA pilihan tidak valid
+        Tampilkan pesan kesalahan
+  SAMPAI pengguna memilih keluar
+SELESAI
+
+// Input Pemeriksaan
+
+Mulai
+  Periksa kapasitas penyimpanan
+  Jika kapasitas tidak mencukupi
+    Tambahkan kapasitas penyimpanan
+
+  Input nomor pemeriksaan
+  Input status produk
+
+  Jika status produk adalah NG
+    Tampilkan daftar jenis NG
+    Input pilihan jenis NG
+    Input keterangan detail kecacatan
+
+  Simpan data pemeriksaan
+  Tampilkan pesan bahwa data berhasil disimpan
+Selesai
+
+// Sorting NG
+
+MULAI
+  Hitung frekuensi setiap jenis NG
+
+  Bandingkan frekuensi setiap jenis NG
+  Jika frekuensi data pertama lebih kecil
+    Tukar posisi kedua data
+
+  Ulangi proses perbandingan
+  Sampai seluruh data terurut
+
+  Tampilkan hasil pengurutan 
+  Tampilkan nomor pemeriksaan untuk setiap jenis NG
+SELESAI
+
+// Searching Data Pemeriksaan
+
+MULAI
+  Input nomor pemeriksaan yang ingin dicari
+
+  Periksa data satu per satu
+  Jika nomor pemeriksaan ditemukan
+    Tampilkan data pemeriksaan
+    Tampilkan jenis NG dan keterangannya
+  Jika tidak ditemukan 
+    Tampilkan pesan data tidak ditemukan
+SELESAI
+
+

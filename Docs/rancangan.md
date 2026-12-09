@@ -106,4 +106,120 @@ MULAI
     Tampilkan pesan data tidak ditemukan
 SELESAI
 
+# Kode Non-Final
+#include <stdio.h>
+#include <string.h>
+
+#define MAX 100
+
+int nomor[MAX];
+int status[MAX];
+
+int jumlah = 0;
+
+void inputData() {
+    int n;
+
+    printf("\n=== INPUT PEMERIKSAAN ===\n");
+    printf("Jumlah barang yang diperiksa: ");
+    scanf("%d", &n);
+
+    for (int i = 0; i < n; i++) {
+        if (jumlah >= MAX) {
+            printf("Kapasitas data penuh!\n");
+            break;
+        }
+
+        nomor[jumlah] = jumlah + 1;
+
+        printf("\nPemeriksaan barang ke-%d\n", jumlah + 1);
+        printf("Status barang (1 = OK, 0 = NG): ");
+        scanf("%d", &status[jumlah]);
+
+        jumlah++;
+    }
+
+    printf("\nData pemeriksaan berhasil disimpan.\n");
+}
+
+void tampilData() {
+    printf("\n=== DATA PEMERIKSAAN ===\n");
+
+    if (jumlah == 0) {
+        printf("Belum ada data.\n");
+        return;
+    }
+
+    for (int i = 0; i < jumlah; i++) {
+        printf("Nomor %d : ", nomor[i]);
+
+        if (status[i] == 1) {
+            printf("OK\n");
+        } else {
+            printf("NG\n");
+        }
+    }
+}
+
+void klasifikasi() {
+    int ok = 0;
+    int ng = 0;
+
+    for (int i = 0; i < jumlah; i++) {
+        if (status[i] == 1) {
+            ok++;
+        } else {
+            ng++;
+        }
+    }
+
+    printf("\n=== KLASIFIKASI BARANG ===\n");
+    printf("Barang OK : %d\n", ok);
+    printf("Barang NG : %d\n", ng);
+    printf("Total     : %d\n", jumlah);
+}
+
+int main() {
+    int pilihan;
+
+    do {
+        printf("\n============================\n");
+        printf(" PROGRAM INSPEKSI PRODUK\n");
+        printf("============================\n");
+        printf("1. Input Pemeriksaan\n");
+        printf("2. Tampilkan Data\n");
+        printf("3. Klasifikasi Barang\n");
+        printf("0. Keluar\n");
+        printf("============================\n");
+
+        printf("Pilih menu: ");
+        scanf("%d", &pilihan);
+
+        switch (pilihan) {
+            case 1:
+                inputData();
+                break;
+
+            case 2:
+                tampilData();
+                break;
+
+            case 3:
+                klasifikasi();
+                break;
+
+            case 0:
+                printf("Program selesai.\n");
+                break;
+
+            default:
+                printf("Pilihan tidak tersedia.\n");
+        }
+
+    } while (pilihan != 0);
+
+    return 0;
+}
+
+
 
